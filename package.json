@@ -1,0 +1,20 @@
+{
+  "name": "ark-bedrock-evolved-guide",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/starlight": "^0.42.8",
+    "astro": "^7.2.10",
+    "sharp": "^0.35.3",
+    "@fontsource/ibm-plex-sans": "^5.2.0",
+    "@fontsource/chakra-petch": "^5.2.0"
+  }
+}

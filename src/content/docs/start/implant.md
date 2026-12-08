@@ -1,0 +1,9 @@
+---
+title: "The Specimen Implant and menus"
+---
+
+<div><p>The Implant is your interface to everything. It is named after you and its lore shows your survivor: level, tribe, unspent stat points, engrams learned, deaths and a specimen code. It cannot be dropped or stored and you never have two.</p> <div class="tw"><table><thead><tr><th>Tile</th><th>What it opens</th></tr></thead><tbody><tr><td>Survivor</td><td>Your level, XP, stats; spend stat points</td></tr><tr><td>Engrams</td><td>Every craftable item by level: green tick = learned, red lock = level too low, grey = not enough points. Tap to learn</td></tr><tr><td>Craft</td><td>Hand crafting (recipes you know), and your crafting queue</td></tr><tr><td>Tribe</td><td>Create / manage a tribe, ranks, alliances, land claims, tribe log</td></tr><tr><td>Whistles</td><td>Orders for every tame within 64 blocks (follow, stay, wander, passive / neutral / aggressive...)</td></tr><tr><td>Dossiers</td><td>A page for every creature with a portrait, diet, temperament, taming, food, stats and abilities</td></tr><tr><td>Menus</td><td>Switch between the ARK-style tile screens and plain lists (also <code>/scriptevent bn_ar:classic</code>)</td></tr><tr><td>Credits</td><td>Credits and support</td></tr><tr><td>Admin Tools</td><td>Operators only: see <a href='#admin'>Admin tools</a></td></tr><tr><td>Creature tiles</td><td>One per tame within 64 blocks: opens its menu from a distance</td></tr></tbody></table></div></div>
+
+### The HUD
+
+<div><p>Bottom right: the status line (level, unspent points, temperature, exhausted / unconscious), bars for Torpor, Stamina and Water, the crafting queue (<i>Metal Pick 4s x3</i>) and, holding a weapon, its ammunition. While riding, a panel on the left shows the creature's name, level, health, stamina and food, with icons for imprint and mate boost. An embryo icon and a countdown appear if the Reaper Queen implanted you.</p></div>

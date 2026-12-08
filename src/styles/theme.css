@@ -1,0 +1,33 @@
+/* ARK Bedrock Evolved guide - theme "Tek" (generated) */
+:root {
+	--sl-color-accent-low: #1d2150;
+	--sl-color-accent: #7b8cff;
+	--sl-color-accent-high: #d3d8ff;
+	--sl-color-white: #ffffff;
+	--sl-color-gray-1: #e7e9f2;
+	--sl-color-gray-2: #c2c5d6;
+	--sl-color-gray-3: #8a8fa8;
+	--sl-color-gray-4: #4a4f66;
+	--sl-color-gray-5: #2a2e40;
+	--sl-color-gray-6: #171a26;
+	--sl-color-black: #0f111a;
+	--sl-font: 'IBM Plex Sans', system-ui, sans-serif;
+	--ark-head: 'Chakra Petch', 'IBM Plex Sans', sans-serif;
+	--ark-ease: cubic-bezier(.2, .7, .2, 1);
+	--ark-lift: 0 6px 20px -8px rgb(0 0 0 / .6);
+}
+:root[data-theme='light'] {
+	--sl-color-accent-low: #e0e4ff;
+	--sl-color-accent: #4352d6;
+	--sl-color-accent-high: #1b2270;
+	--sl-color-white: #0f111a;
+	--sl-color-gray-1: #1c1f2e;
+	--sl-color-gray-2: #33374a;
+	--sl-color-gray-3: #5c6179;
+	--sl-color-gray-4: #9094a9;
+	--sl-color-gray-5: #cdd0dc;
+	--sl-color-gray-6: #ebedf4;
+	--sl-color-gray-7: #f3f4f9;
+	--sl-color-black: #fbfbfe;
+	--ark-lift: 0 6px 18px -8px rgb(30 40 90 / .25);
+}
